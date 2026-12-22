@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kader Studios — Her Karar Yeni Bir Kader</title>
-  <meta name="description" content="Kader Studios resmi web sitesi. Her karar yeni bir kader, her son başka bir yol. İlk mobil oyunumuz Hamam Böceği Türkiye'de çok yakında Google Play'de!">
+  <meta name="description" content="Kader Studios resmi web sitesi. Her karar yeni bir kader, her son başka bir yol. 45 günlük seçim tabanlı yerli hayat simülasyonu Hamam Böceği Türkiye'de çok yakında Google Play'de!">
   <meta property="og:title" content="Kader Studios">
   <meta property="og:description" content="Her karar yeni bir kader, her son başka bir yol. Hamam Böceği Türkiye'de çok yakında Google Play'de!">
   <meta property="og:type" content="website">
@@ -229,7 +229,7 @@
       border-radius: 18px;
       padding: 32px;
       display: grid;
-      grid-template-columns: 1.35fr 0.85fr;
+      grid-template-columns: 1.05fr 1fr;
       gap: 28px;
       align-items: center;
     }
@@ -267,6 +267,7 @@
     .game-info p {
       color: #CBD5E1;
       margin-bottom: 18px;
+      font-size: 0.96rem;
     }
 
     .tags {
@@ -291,53 +292,110 @@
       gap: 12px;
     }
 
-    .phone-preview {
+    /* Game Overview Showcase Panel */
+    .showcase-panel {
       background: #0A0F1B;
-      border: 2px solid var(--border);
-      border-radius: 22px;
-      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
     }
 
-    .phone-top {
+    .showcase-header {
       display: flex;
+      align-items: center;
       justify-content: space-between;
-      font-size: 0.75rem;
-      color: var(--muted);
+      gap: 10px;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      padding-bottom: 10px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+    }
+
+    .showcase-pill {
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      color: var(--gold-light);
+      font-size: 0.72rem;
+    }
+
+    .era-track {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
       margin-bottom: 14px;
     }
 
-    .msg-box {
-      background: var(--card);
-      border-left: 3px solid var(--gold);
+    .era-step {
+      background: rgba(212, 175, 55, 0.08);
+      border: 1px solid rgba(212, 175, 55, 0.25);
       border-radius: 10px;
-      padding: 12px 14px;
-      margin-bottom: 14px;
+      padding: 8px 10px;
+      text-align: center;
     }
 
-    .msg-sender {
-      font-size: 0.82rem;
+    .era-num {
+      display: block;
+      font-size: 0.68rem;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+    }
+
+    .era-name {
+      font-size: 0.84rem;
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+
+    .sys-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .sys-item {
+      background: var(--card);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 11px;
+      padding: 12px;
+    }
+
+    .sys-title {
+      font-size: 0.86rem;
       font-weight: 700;
       color: var(--gold-light);
       margin-bottom: 4px;
     }
 
-    .msg-text {
-      font-size: 0.9rem;
-      color: var(--text);
+    .sys-desc {
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.45;
     }
 
-    .choice-btn {
-      font-size: 0.83rem;
-      text-align: center;
-      padding: 9px 12px;
-      border-radius: 8px;
-      border: 1px solid rgba(212, 175, 55, 0.35);
-      color: #E2E8F0;
-      background: rgba(212, 175, 55, 0.07);
-      margin-top: 8px;
+    .showcase-foot {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+
+    .showcase-foot strong {
+      color: var(--text);
     }
 
     /* About Grid */
@@ -480,6 +538,7 @@
         padding: 56px 0 40px;
       }
 
+      .sys-grid,
       .grid-3,
       .social-grid {
         grid-template-columns: 1fr;
@@ -533,14 +592,16 @@
             </div>
             <h3>Hamam Böceği Türkiye'de</h3>
             <p>
-              Türkiye'nin gündelik hayatından, sokak kültüründen ve mizahından ilham alan etkileşimli mobil hikâye oyunu.
-              Diva'dan gelen beklenmedik mesajlar, Almancı Dayı'nın bitmeyen dertleri ve vereceğin kritik kararlarla kendi sonunu yaz.
+              Gençlikten yaşlılığa uzanan <strong>45 günlük</strong> seçim tabanlı yerli hayat simülasyonu.
+              Mahalle kültürünün ve Türkiye gündeminin tam ortasında; kariyerini kur, oto galeride al-sat yap,
+              altın borsasını takip et, emlak ve imajını yönet, 9 farklı mini oyun ve kritik kararlarla kendi mirasını oluştur.
             </p>
             <div class="tags">
-              <span class="tag">Etkileşimli Hikâye</span>
-              <span class="tag">Yerel Mizah</span>
+              <span class="tag">Hayat Simülasyonu</span>
+              <span class="tag">45 Gün &bull; 3 Dönem</span>
+              <span class="tag">9 Mini Oyun</span>
+              <span class="tag">Çoklu Sonlar</span>
               <span class="tag">Android</span>
-              <span class="tag">Türkçe</span>
             </div>
             <div class="game-buttons">
               <span class="btn btn-soon" aria-disabled="true">Google Play — Çok Yakında</span>
@@ -548,17 +609,50 @@
             </div>
           </div>
 
-          <div class="phone-preview" aria-label="Oyun içi mesaj temsili önizlemesi">
-            <div class="phone-top">
-              <span>5G &bull; Mesajlar</span>
-              <span>HBT</span>
+          <div class="showcase-panel" aria-label="Hamam Böceği Türkiye'de oyun sistemleri özeti">
+            <div class="showcase-header">
+              <span>Oyun İçi Dünya</span>
+              <span class="showcase-pill">HBT &bull; 45 Gün</span>
             </div>
-            <div class="msg-box">
-              <div class="msg-sender">Diva</div>
-              <div class="msg-text">Çok kötüyüm lütfen gel...</div>
+
+            <div class="era-track">
+              <div class="era-step">
+                <span class="era-num">1. Dönem</span>
+                <span class="era-name">Gençlik</span>
+              </div>
+              <div class="era-step">
+                <span class="era-num">2. Dönem</span>
+                <span class="era-name">Orta Yaş</span>
+              </div>
+              <div class="era-step">
+                <span class="era-num">3. Dönem</span>
+                <span class="era-name">Yaşlılık</span>
+              </div>
             </div>
-            <div class="choice-btn">Koşarak git</div>
-            <div class="choice-btn">Görüldü at</div>
+
+            <div class="sys-grid">
+              <div class="sys-item">
+                <div class="sys-title">Kariyer &amp; Ticaret</div>
+                <div class="sys-desc">İş basamakları, oto galeri al-sat sistemi ve emlak/imaj yönetimi.</div>
+              </div>
+              <div class="sys-item">
+                <div class="sys-title">Altın &amp; Gündem</div>
+                <div class="sys-desc">Oyun içi telefon üzerinden haber takibi ve altın borsası işlemleri.</div>
+              </div>
+              <div class="sys-item">
+                <div class="sys-title">Mekanlar &amp; Mini Oyun</div>
+                <div class="sys-desc">Kıraathane arka odası, ganyan, şans oyunları ve 9 farklı mini oyun.</div>
+              </div>
+              <div class="sys-item">
+                <div class="sys-title">Aile &amp; Miras</div>
+                <div class="sys-desc">İlişkiler, aile kurma ve her karara göre şekillenen farklı sonlar.</div>
+              </div>
+            </div>
+
+            <div class="showcase-foot">
+              <span>Tür: <strong>Seçim Tabanlı Simülasyon</strong></span>
+              <span>Dil: <strong>Türkçe</strong></span>
+            </div>
           </div>
         </div>
       </div>
